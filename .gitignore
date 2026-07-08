@@ -1,0 +1,54 @@
+# Competition data — never commit
+data/raw/
+data/processed/
+*.json.bak
+
+# Prediction CSVs — never commit
+submissions/*.csv
+
+# Model weights — never commit to GitHub (use Kaggle Dataset instead)
+checkpoints/
+*.pt
+*.bin
+*.safetensors
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+*.env.local
+
+# Logs
+*.log
+logs/
+
+# Credentials
+*.key
+*.pem
+*.token
