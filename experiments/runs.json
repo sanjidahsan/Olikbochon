@@ -1,0 +1,23 @@
+{
+  "competition": "অলীকবচন Datathon 2.0",
+  "metric": "macro_f1",
+  "runs": [
+    {
+      "id": "run_000",
+      "model": "baseline_starter",
+      "date": "Day 1",
+      "cv_macro_f1": null,
+      "lb_score": 0.5456,
+      "params": {
+        "model_id": "starter_notebook",
+        "max_len": null,
+        "epochs": null,
+        "lr": null,
+        "batch_size": null
+      },
+      "oof_proba_path": null,
+      "submission_file": null,
+      "notes": "Kaggle starter notebook baseline. Reference point."
+    }
+  ]
+}
